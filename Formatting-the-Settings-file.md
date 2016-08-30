@@ -12,6 +12,8 @@ The predictor values should be placed in columns, from left to right in the same
 
 The `Wins so far` column allows you to recalculate probabilities after rounds have completed. For instance, once you know the results for the Round of 64, you can re-run the program with `1` in each column for every team that won the Round of 64. Do not include play-in games in the win count.
 
+Note that the `Bracket Position` column is not read by the program; you can put any descriptive information of your choice into this column.
+
 *ncaasim does not yet consider play-in games. Of the eight teams that will compete in a play-in, select the four that are likely to win to include among the 64 teams. The remaining four teams should be listed in the bottom section of the file.
 
 
